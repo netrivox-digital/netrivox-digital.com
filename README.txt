@@ -1,4 +1,6 @@
-Open index.html. Each header link loads a different HTML page.
-Replace placeholder hello@example.com in script.js before using the contact form.
-The header uses a CSS logo inspired by your screenshot, not the exact original logo image.
-Work examples are illustrative. Website not published.
+Netrivox links-ready website. Upload all files to the root of your GitHub Pages repository. Booking calendar, email, WhatsApp, LinkedIn, Facebook and Instagram are linked. YouTube, TikTok, reviews, CRM demo, video testimonials and projects are Coming Soon placeholders; no fabricated results. Newsletter is not connected. Contact form opens email application. Privacy Policy and Terms are drafts and must be reviewed for actual operations, legal requirements, retention, cookies, vendors and jurisdiction before being relied on. The original logo asset was not available in this environment; the header uses a stylized text mark. Replace it with the original logo before launch. Visuals in this website were generated with Microsoft Copilot.
+PREMIUM DESIGN UPDATE: original uploaded logo image is now embedded as netrivox-original-logo.png; original #020D1B to #071A2B backgrounds and #2A3FE0 / #2F7FE8 / #33E0C4 gradients applied. Added animated bento section, interactive CRM pipeline, ambient background, scroll reveal, and button shimmer. All pages remain separate. Newsletter remains a placeholder, legal pages are drafts. Do not publish fabricated testimonials or results.
+
+Social media icons for LinkedIn, Facebook, Instagram, WhatsApp are included in all page footers.
+
+Premium enhancements: original logo and Inter/navy-blue-mint palette, animated ambient elements, scroll progress bar, card spotlights, responsive and reduced-motion support.
