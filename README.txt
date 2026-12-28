@@ -1,6 +1,14 @@
-Netrivox links-ready website. Upload all files to the root of your GitHub Pages repository. Booking calendar, email, WhatsApp, LinkedIn, Facebook and Instagram are linked. YouTube, TikTok, reviews, CRM demo, video testimonials and projects are Coming Soon placeholders; no fabricated results. Newsletter is not connected. Contact form opens email application. Privacy Policy and Terms are drafts and must be reviewed for actual operations, legal requirements, retention, cookies, vendors and jurisdiction before being relied on. The original logo asset was not available in this environment; the header uses a stylized text mark. Replace it with the original logo before launch. Visuals in this website were generated with Microsoft Copilot.
-PREMIUM DESIGN UPDATE: original uploaded logo image is now embedded as netrivox-original-logo.png; original #020D1B to #071A2B backgrounds and #2A3FE0 / #2F7FE8 / #33E0C4 gradients applied. Added animated bento section, interactive CRM pipeline, ambient background, scroll reveal, and button shimmer. All pages remain separate. Newsletter remains a placeholder, legal pages are drafts. Do not publish fabricated testimonials or results.
+NETRIVOX GITHUB PAGES WEBSITE
 
-Social media icons for LinkedIn, Facebook, Instagram, WhatsApp are included in all page footers.
+Upload all files from this ZIP to the ROOT of your GitHub repository (not the ZIP itself).
+Set Settings > Pages > Deploy from a branch > main / (root).
+Home: index.html. Other pages use .html links, suitable for GitHub Pages.
 
-Premium enhancements: original logo and Inter/navy-blue-mint palette, animated ambient elements, scroll progress bar, card spotlights, responsive and reduced-motion support.
+NOTES BEFORE PUBLISHING:
+- The logo shown is a visual approximation from the generated website reference, NOT a pixel-exact original logo. Replace brand-reference.png with the original logo image for exact fidelity.
+- Team image is illustrative AI-generated imagery. Founder portrait is supplied from available project assets.
+- Case studies are clearly labeled concepts, not verified client work.
+- Privacy and Terms pages are starter placeholders, not legal advice. Review before public launch.
+- Booking/social links were supplied earlier in the project.
+- No external JS libraries. CSS uses Google Fonts with local font fallback.
+- Site uses original dark navy and blue-to-mint palette.
