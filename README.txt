@@ -12,3 +12,5 @@ NOTES BEFORE PUBLISHING:
 - Booking/social links were supplied earlier in the project.
 - No external JS libraries. CSS uses Google Fonts with local font fallback.
 - Site uses original dark navy and blue-to-mint palette.
+
+GHL EXCLUSIVE UPDATE: All homepage tool badges are now GHL platform features. Added interactive command center and motion cards. No performance claims or client statistics.
